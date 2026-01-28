@@ -183,7 +183,7 @@
 <script>
 function confirmarEliminacion(reunionId, nombreReunion) {
     document.getElementById('nombreReunion').textContent = nombreReunion;
-    document.getElementById('formEliminar').action = `/zoom/reunion/${reunionId}/eliminar/`;
+    document.getElementById('formEliminar').action = `/eliminar/${reunionId}/`;
     const modal = new bootstrap.Modal(document.getElementById('modalEliminar'));
     modal.show();
 }
